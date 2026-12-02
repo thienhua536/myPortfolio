@@ -107,7 +107,15 @@
             <h3>6. Why is client-side validation not enough for security?</h3>
           <p>
 
-          </p>         
+          </p> 
+
+              <div id="clock"></div>
+<script>
+  setInterval(() => {
+    const now = new Date();
+    document.getElementById('clock').innerText = now.toLocaleTimeString();
+  }, 1000);
+</script>
          </div>
         </div>
       </div>
