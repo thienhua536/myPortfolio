@@ -14,18 +14,50 @@
       <ul>
         <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
         <li><a href="classwork.html">Classwork</a></li><li><a href="/login">Login</a></li>
+        <li><button style="background-color: tomato; height: 40px; width: 120px; margin-left: 800px;" id="changePlanet">what about Javascript?</button>
+</li>
         
       </ul>
     </nav>
     <section class="content">
-      
-      <h2 class="h">To Investigate the html and css structure: check <a href="about.html">About</a> </h2>
-      
+       <h2 id="thePlanet" class="h" style="color:cornsilk">
+  To Inspect the html and css structure: check <a href="about.html">About</a>
+</h2>
+
+<script>
+//as source from developer.mozilla.org in moulde 3
+// access to an element which doesn't have an ID
+  const thething = document.getElementById("thePlanet");
+  const button = document.getElementById("changePlanet");
+
+  // Save the original states before any clicks happen
+  const og = thething.innerHTML; 
+  //Getting the property returns a string containing the HTML 
+  const ogbutton = button.textContent;
+
+  // Track whether the content is currently on yet
+  let bruh = false;
+
+  function clickAction() {
+    if (!bruh) {
+      thething.textContent = "Yeah... the same for Javascript...";
+      button.textContent = "what about HTML/CSS";
+      bruh = true;
+    } else {
+      thething.innerHTML = og;
+      button.textContent = ogbutton;
+      bruh = false;
+    }
+  }
+
+  button.onclick = clickAction;
+</script>
+
       <div class="product" >
         <div class="productinfo">
           <div class="description">
             <h3>1. What is JavaScript used for?</h3>
-            <p>JavaScript is a cross-platform, object-oriented scripting language used to make webpages <p style="font-weight: bold;">interactive</p></p>
+            <p>JavaScript is a cross-platform, object-oriented scripting language used to make webpages <span style="font-weight: bold;">interactive</span></p>
           </div>
         </div>
       </div>
@@ -48,7 +80,7 @@
         <div class="productinfo">
           <div class="description">
             <h3>3. What is a function?</h3>
-            <p>A <p style="font-weight: bold; color: orange">function</p> is a block of code that we give a name. It performs a specific task (or function!), and can be run over and over again.</p>
+            <p>A <span style="font-weight: bold; color: orange">function</span> is a block of code that we give a name. It performs a specific task (or function!), and can be run over and over again.</p>
           </div>
         </div>
       </div>
@@ -56,8 +88,27 @@
         <div class="productinfo">
           <div class="description">
             <h3>4. What is the DOM?</h3>
-            <p>The <p style="font-weight: bold; color: blue">DOM</p> or Document Object Model is an API that are representaion and interaction with any HTML markup language document, it loaded in the browser and representing the document as a node tree or DOM tree, where each node is a part of the document, it allows code running in a browser to access and interact with every othe node.</p>
+            <p>The <span style="font-weight: bold; color: blue">DOM</span> or Document Object Model is an API that are representaion and interaction with any HTML markup language document, it loaded in the browser and representing the document as a node tree or DOM tree, where each node is a part of the document, it allows code running in a browser to access and interact with every othe node.</p>
           </div>
+        </div>
+      </div>
+      <div class="product" >
+        <div class="productinfo">
+          <div class="description">
+            <h3>5. What is an event listener?</h3>
+            <p>The addEventListener() method of the EventTarget interface sets up a function that will be called whenever the specified event is delivered to the target.</p>
+            <p>It allows adding more than one handler for an event. This is particularly useful for libraries, JavaScript modules, or any other kind of code that needs to work well with other libraries or extensions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="product" >
+        <div class="productinfo">
+          <div class="description">
+            <h3>6. Why is client-side validation not enough for security?</h3>
+          <p>
+
+          </p>         
+         </div>
         </div>
       </div>
   
