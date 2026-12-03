@@ -25,7 +25,7 @@
 </h2>
 
 <script>
-//as source from developer.mozilla.org in moulde 3
+ //as source from developer.mozilla.org in moulde 3
 // access to an element which doesn't have an ID
   const thething = document.getElementById("thePlanet");
   const button = document.getElementById("changePlanet");
@@ -50,7 +50,8 @@
     }
   }
 
-  button.onclick = clickAction;
+
+  button.addEventListener("click", clickAction);
 </script>
 
       <div class="product" >
@@ -106,8 +107,9 @@
           <div class="description">
             <h3>6. Why is client-side validation not enough for security?</h3>
           <p>
-
+            client-side form validation helps ensure data entered matches the requirements set forth in the various form controls.
           </p> 
+          <p>It is not enough because user can easily skip or edit those check AS IT RUNS ON THE USER'S DEVICE, where attacker controls the environment and can be easliy bypassed</p>
 
               <div id="clock"></div>
 <script>
@@ -117,6 +119,17 @@
   }, 1000);
 </script>
          </div>
+        </div>
+      </div>
+      
+
+      <div class="product" >
+        <img src="https://github.com/thienhua536/myPortfolio/blob/main/uwubaka.png?raw=true" alt="kaboom">
+        <div class="productinfo">
+          <div class="description">
+            <h3>Button</h3>
+            <p>This cover step 1 - 4, with a button that interact with the html structure and a little help from addEventListener works on function and values</p>
+          </div>
         </div>
       </div>
   
