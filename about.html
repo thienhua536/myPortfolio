@@ -4,17 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mine</title>
+    <title>lol</title>
     <link rel="stylesheet" href="style.css">
 </head>
-  <body style="background-color: #536710;">
+  <body >
     <header>
       <h1 class="h">My Shop <span class="subheading">Portfolio</span></h1>
     </header>
     <nav>
       <ul>
-        <li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li>
-        <li><a href="classwork.html">Classwork</a></li><li><a href="/login">Login</a></li>
+        <li><a style="color: rgb(12, 47, 78);" href="index.html">Home</a></li><li><a style="color: rgb(12, 47, 78);" href="about.html">About</a></li>
+        <li><a style="color: rgb(12, 47, 78);" href="classwork.html">Classwork</a></li><li><a style="color: rgb(12, 47, 78);" href="login.html">Login</a></li>
         
       </ul>
     </nav>
@@ -39,7 +39,7 @@
             <p>The header displays the website title and the main contains uses a section element to group tge information. Each information or PRODUCT is placed insde a div, which includes images, description, price and a Buy button</p>
           </div>
           <p class="price">$0</p>
-          <a class="button">Buy</a>
+          <a type="button" class="button" id="about-buy">Buy</a>
           <p>I used CSS clasess to style individual elements (module 2), Grid to arrange the PRODUCT box into 3 collumns</p>
         </div>
       </div>
@@ -54,5 +54,13 @@
       </div>
       
     </section>
+    <script>
+      const buyButt = document.getElementById("about-buy");
+      buyButt.addEventListener("click", () => {
+        buyButt.textContent ="SKIBIDIIIIIIII!";
+        buyButt.disabled =true;
+
+      });
+    </script>
   </body>
 </html>
